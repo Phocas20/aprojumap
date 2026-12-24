@@ -1,0 +1,14 @@
+APROJUMAP WEBSITE — QUICK START (Windows)
+
+1) Install Node.js (20 LTS) and MySQL.
+2) Create database aprojumap_db in MySQL (see database/schema.sql). Tables are also created automatically on first backend start.
+3) Backend: open the backend folder, edit .env (MySQL password, JWT_SECRET, ADMIN_PASSWORD).
+   In the backend terminal run:  npm install   then   npm run dev
+4) Frontend: open a second terminal in the frontend folder and run:  npm install   then   npm run dev
+5) Open http://localhost:5173
+6) Admin portal: http://localhost:5173/admin/login
+7) Forgot the admin password? Use the "Forgot your password?" link. Without SMTP settings the reset link is printed in the backend terminal.
+   Or reset directly:  cd backend  &&  npm run reset-admin-password -- admin@aprojumap.org "NewPassword123"
+
+The initial admin account is created from backend/.env on the first startup.
+Change ADMIN_PASSWORD before first startup and keep credentials private.
